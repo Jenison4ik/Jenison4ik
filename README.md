@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/waves.svg" width="100%" alt="ASCII ocean waves">
+</p>
+
 ## Hi there 👋
 
 <!--
